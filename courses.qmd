@@ -1,0 +1,12 @@
+---
+title: "Courses"
+---
+
+## Current courses
+
+-   [STATS 545 (Exploratory Data Analysis)](https://ubc-stat.github.io/stat545/)
+
+## Past Courses
+
+-   ZOOL 503 (Graduate Seminars in Zoology)
+-   AANB 500 (Graduate Seminar)

@@ -1,11 +1,20 @@
 ---
-title: "Personalwebsite"
+title: "Courtney Dragota"
+
+about:
+  template: jolla
+  image: images/IMG_2206.jpeg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/courtneydragota
 ---
 
-This is a Quarto website.
+*Masters Student in Applied Animal Biology*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+## Education
+
+Bachelor of Advanced Science (Honours), University of Auckland | 2021-2024
+
