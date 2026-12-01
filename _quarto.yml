@@ -3,13 +3,31 @@ project:
   output-dir: docs
 
 website:
+  favicon: images/IMG_2206.jpeg
   title: "Courtney Dragota"
-  navbar:
+  navbar: 
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill #find the names of the icons at icons.getbootstrap.com
       - courses.qmd
-
+      - sidebar:projects 
+    right: 
+      - href: "https://github.com/courtneydragota/courtneydragota.github.io"
+        text: "GitHub Repository"
+        icon:  github
+  sidebar: 
+    - id: projects
+      title: "Projects"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+          - projects/project1.qmd
+          - projects/project2.qmd
+ 
 format:
   html:
     theme:
