@@ -16,7 +16,7 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
+    toc: true #if you want a table of contents on the pages of the different headings
 
 
 
