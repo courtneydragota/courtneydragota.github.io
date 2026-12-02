@@ -2,11 +2,10 @@
 title: "Courses"
 ---
 
-## Current courses
+## Courses taken for my Masters
 
--   [STATS 545 (Exploratory Data Analysis)](https://ubc-stat.github.io/stat545/)
-
-## Past Courses
-
--   ZOOL 503 (Graduate Seminars in Zoology)
--   AANB 500 (Graduate Seminar)
+| Course code | Credits | Completed? |
+|--------------------------------------|-----------------|------------------|
+| [STATS 545 (Exploratory Data Analysis)](https://ubc-stat.github.io/stat545/) | 3 | No |
+| ZOOL 503 (Graduate Seminars in Zoology) | 6 | Yes |
+| AANB 500 (Graduate Seminar) | 3 | Yes |

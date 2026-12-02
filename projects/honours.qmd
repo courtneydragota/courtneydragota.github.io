@@ -1,0 +1,11 @@
+---
+title: "Honours Project: The effect of hyperoxia and high temperatures on the metabolic rate of coastal shrimp"
+---
+
+## Abstract
+
+Temperature and oxygen levels fluctuate considerably in coastal rock pools and significantly affect the organisms that live in these environments. Algal-induced hyperoxia, oxygen supersaturation in water caused by photosynthesis, and thermal ramping are common during daytime low tides when water in rock pools becomes trapped under strong solar radiation. Hyperoxia has been recorded to act as a buffer to thermal stress, increasing the metabolic scope of rock pool animals at high temperatures, and the upper thermal tolerance limit of various crustaceans. To assess universal applicability of these responses, this study measured the metabolic rate of a common rock pool shrimp, Palaemon affinis, from an ambient temperature of 21 °C to 30 °C, under both normoxic and hyperoxic conditions. It was found that hyperoxia increased the maximum metabolic rate and metabolic scope of P. affinis at both ambient and high temperatures. The upper thermal tolerance limit of P. affinis was also compared between normoxic and hyperoxic conditions by warming the water until shrimp experienced behavioural disorientation. This study found that hyperoxia had no effect on the upper thermal tolerance limit of P. affinis. Overall, this study finds that for P.affinis hyperoxia provides a metabolic benefit at non-lethal temperatures, but not lethal ones. Algal-induced hyperoxia, therefore, appears to equip P. affinis with tolerance to commonly experienced rock pool temperatures.
+
+## DOI
+
+<https://doi.org/10.1016/j.jembe.2026.152236>

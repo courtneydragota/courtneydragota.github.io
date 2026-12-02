@@ -1,5 +1,10 @@
 ---
-title: "Effect of combined hypoxia and high CO2 on the development of larval coho salmon"
+title: "Masters project 2: Effect of combined hypoxia and high CO2 on the development of larval coho salmon"
 ---
 
+## Background
+When salmon larvae are developing in the natural environment, the develop in redds, salmon nests that are up to 300mm deep in the gravel. These environments can be hypoxia (low in oxygen) as well as acidic due to the respiration of the organisms in the gravel. In periods of low flow, there is insufficient fresh water flushing out the redds leading to low oxygen and high CO2 happening at the same time. Previous studies have looked at the effects of hypoxia and high CO2 seperately but the combined effect on larval salmon has never been studied. Therefore this study aimed to investigate the separate and combined effects of hypoxia and high CO2 on the development of larval coho salmon.
+
+
 ## Findings
+Still in progress.

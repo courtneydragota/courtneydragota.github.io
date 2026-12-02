@@ -1,7 +1,12 @@
 ---
-title: "Effect of fluctuating hypoxia on the development of larval coho salmon"
+title: "Masters project 1: Effect of fluctuating hypoxia on the development of larval coho salmon"
 ---
 
-## Findings
+## Background
+In the natural environment salmon larvae spend their early month of development in redds, nests up to 300mm deep in the gravel. This frequently experiences low oxygen levels which occur periodically. Very few studies have looked into the effects of fluctuating hypoxia (low oxygen), most studies look at the effect of static hypoxia. This stidy aimed to investigate the impacts of fluctuating hypoxia compared to static hypoxia on the development of larval coho salmon.
+
+## Findings 
+It was found that larvae exposed to static hypoxia had slower development than both the control and fluctuating fish. 
+More in depth findings are still in process.
 
 
