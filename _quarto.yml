@@ -13,6 +13,8 @@ website:
         text: " "
         icon: house-door-fill #find the names of the icons at icons.getbootstrap.com
       - courses.qmd
+      - href: listing.qmd
+        text: "Listing"
       - sidebar:projects 
     right: 
       - href: "https://github.com/courtneydragota/courtneydragota.github.io"
@@ -28,7 +30,7 @@ website:
           - projects/honours.qmd
           - projects/project1.qmd
           - projects/project2.qmd
-          
+      
  
 format:
   html:

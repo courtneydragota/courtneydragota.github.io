@@ -1,0 +1,9 @@
+---
+title: "Blog"
+listing:
+  contents:
+    - "option1.qmd"
+    - "option2.qmd"
+  type: grid
+---
+
