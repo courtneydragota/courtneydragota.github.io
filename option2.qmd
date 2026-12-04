@@ -3,3 +3,5 @@ title: "Second year of masters"
 
 ---
 
+## Lab analyses
+I have found my experience analysing samples in the lab 
