@@ -48,7 +48,7 @@
     "href": "listing.html",
     "title": "Blog",
     "section": "",
-    "text": "First year of masters\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSecond year of masters\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Note\n\n\n\nTo see different blog entries click on the titles.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFirst year of masters\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSecond year of masters\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "courses.html",
@@ -130,5 +130,19 @@
     "title": "First year of masters",
     "section": "Running my experiments",
     "text": "Running my experiments"
+  },
+  {
+    "objectID": "option2.html",
+    "href": "option2.html",
+    "title": "Second year of masters",
+    "section": "",
+    "text": "I have found my experience analyzing samples in the lab t"
+  },
+  {
+    "objectID": "option2.html#lab-analyses",
+    "href": "option2.html#lab-analyses",
+    "title": "Second year of masters",
+    "section": "",
+    "text": "I have found my experience analyzing samples in the lab t"
   }
 ]

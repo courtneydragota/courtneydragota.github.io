@@ -7,3 +7,6 @@ listing:
   type: grid
 ---
 
+::: callout-note
+To see different blog entries click on the titles.
+:::

@@ -35,7 +35,7 @@ website:
 format:
   html:
     theme:
-      - cosmo
+      - spacelab
       - brand
     css: styles.css
     toc: true #if you want a table of contents on the pages of the different headings
