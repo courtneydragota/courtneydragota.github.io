@@ -10,7 +10,7 @@ about:
       href: https://github.com/courtneydragota
 ---
 
-*Masters Student in Applied Animal Biology*
+*Masters Student in Applied Animal Biology*  
 
 University of British Columbia
 

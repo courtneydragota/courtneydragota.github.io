@@ -15,7 +15,7 @@ website:
       - courses.qmd
       - href: listing.qmd
         text: "Blog"
-      - sidebar:projects 
+      - sidebar:projects
     right: 
       - href: "https://github.com/courtneydragota/courtneydragota.github.io"
         text: "GitHub Repository"
