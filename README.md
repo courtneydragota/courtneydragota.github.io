@@ -1,4 +1,4 @@
-##My Personal Website
+## My Personal Website
 
 The purpose of this website is to display information about me and my masters. This includes information about my courses, research projects and my experience during this degree. 
 
