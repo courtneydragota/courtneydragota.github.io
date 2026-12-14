@@ -14,7 +14,7 @@ website:
         icon: house-door-fill #find the names of the icons at icons.getbootstrap.com
       - courses.qmd
       - href: listing.qmd
-        text: "Listing"
+        text: "Blog"
       - sidebar:projects 
     right: 
       - href: "https://github.com/courtneydragota/courtneydragota.github.io"
