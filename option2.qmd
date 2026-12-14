@@ -1,7 +1,9 @@
 ---
 title: "Second year of masters"
+image: "secondyear.png"
 
 ---
+![](secondyear.png)
 
 ## Lab analyses
-I have found my experience analyzing samples in the lab t
+I have found my experience analyzing samples in the lab to be a very valuable experience. Learning to do different procedures has been really helpful and through this experience I was able to collaborate with so many different people and labs. 

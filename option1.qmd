@@ -1,9 +1,12 @@
 ---
 title: "First year of masters"
-
+image: "firstyear.jpg"
 ---
 
+![](firstyear.jpg)
+
 ## Starting at UBC
+Starting my masters as an international student was exciting, UBC has such an amazing campus and environment. Starting a masters really helped me take accountability for my work and my timeline, and my time management is improving greatly through this experience.
 
 ## Running my experiments
-
+Running my experiments, mainly raising the larval salmon, was a very intense experience for me. It was a crazy experience to be checking in on animals everyday for nearly 4 months, but at the end it was really rewarding. Overall, it has given me a huge respect for all the animal researchers around the world. 
